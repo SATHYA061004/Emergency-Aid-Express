@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Services</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Link to FontAwesome for icons -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="sidebar">
+        <h2>EMERGENCY AID EXPRESS</h2>
+        <ul>
+            <li><a href="index.html">Login</a></li>
+            <li><a href="registration.html">Registrations</a></li>
+            <li><a href="dashboard.html">Home</a></li>
+            <li><a href="emergency_services.html">Emergency Services</a></li>
+            <li><a href="women_helpline.html">Women Helpline</a></li>
+            <li><a href="child_helpline.html">Child Helpline</a></li>
+            <li><a href="health_helpline.html">Health Helpline</a></li>
+            <li><a href="mental_helpline.html">Mental Health Helpline</a></li>
+            <li><a href="senior_helpline.html">Senior Citizens Helpline</a></li>
+            <li><a href="legal_helpline.html">Legal Aid and Human Rights</a></li>
+            <li><a href="disaster_helpline.html">Disaster Management Helpline</a></li>
+            <li><a href="road_helpline.html">Road Safety Helpline</a></li>
+            <li><a href="railway_helpline.html">Railway Helpline</a></li>
+            <li><a href="app_customer_care.html">App Customer Care</a></li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <h2 class="header">Emergency Services</h2>
+        <div class="services-grid">
+            <!-- Police Service Block -->
+            <div class="service-item">
+                <img src="https://c8.alamy.com/comp/2TD0J4B/vector-illustration-of-police-station-view-police-officer-calling-on-phone-and-prisoner-in-jail-2TD0J4B.jpg" alt="Police" />
+                <h3>Police</h3>
+                <div class="button-group">
+                    <button class="call-button" id="call-fire"onclick="makeCall('100')">Call</button>
+                    <button class="call-button" id="call-fire"onclick="sendMessage('100')">Message</button> 
+                </div>
+            </div>
+        
+            <!-- Fire Service Block -->
+            <div class="service-item">
+                <img src="https://previews.123rf.com/images/phoopanotpics/phoopanotpics2107/phoopanotpics210700029/172343396-firefighters-are-putting-out-the-fire-for-safety-vector-design.jpg" alt="Fire" />
+                <h3>Fire</h3>
+                <div class="button-group">
+                    <button class="call-button" id="call-fire"onclick="makeCall('101')">Call</button>
+                    <button class="call-button" id="call-fire"onclick="sendMessage('101')">Message</button>
+                </div>
+            </div>
+
+             <!-- Fire Service Block -->
+             <div class="service-item">
+                <img src="https://www.shutterstock.com/image-vector/ambulance-car-lights-vector-isolated-260nw-547709539.jpg" alt="Ambulance" />
+                <h3>Ambulance</h3>
+                <div class="button-group">
+                    <button class="call-button" id="call-fire"onclick="makeCall('108')">Call</button>
+                    <button class="call-button" id="call-fire"onclick="sendMessage('108')">Message</button>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+
+    <script src="location.js"></script>
+</body>
+</html>

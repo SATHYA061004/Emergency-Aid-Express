@@ -1,0 +1,116 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 20%;
+  background-color: #2c2c2c;
+  color: rgb(235, 225, 225);
+  padding: 20px;
+}
+
+.sidebar h2 {
+  text-transform: uppercase;
+  color: #dd0824;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.sidebar ul {
+  list-style-type: none;
+  padding: 0;
+  color: antiquewhite;
+}
+
+.sidebar ul li {
+  padding: 15px 0;
+  cursor: pointer;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.sidebar ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+.sidebar ul li:hover,
+.sidebar ul li.active {
+  background-color: #e6324b;
+  color: rgb(224, 209, 209);
+}
+.main-content {
+  flex: 1;
+  background-color: #e9b4b4;
+  padding: 50px;
+}
+
+.header {
+  color: red;
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.services-grid {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.service-item {
+  text-align: center;
+  background-color: #ffff
+  ;
+  padding: 20px;
+  border-radius: 8px;
+  width: 250px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease-in-out;
+  margin-bottom: 30px;
+}
+
+.service-item:hover {
+  transform: scale(1.05);
+}
+
+.service-item img {
+  width: 150px;
+  height: 150px;
+  margin-bottom: 10px;
+}
+
+.service-item h3 {
+  color: black;
+  margin-top: 0;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  color: rgb(239, 229, 229);
+  font-weight: bold;
+}
+
+.call-button {
+  background-color: rgb(225, 30, 30);
+}
+
+.message-button {
+  background-color: #ff6363;
+}
+
+button i {
+  margin-right: 5px;
+}

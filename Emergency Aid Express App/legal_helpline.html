@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Services</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Link to FontAwesome for icons -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="sidebar">
+        <h2>EMERGENCY AID EXPRESS</h2>
+        <ul>
+            <li><a href="index.html">Login</a></li>
+            <li><a href="registration.html">Registrations</a></li>
+            <li><a href="dashboard.html">Home</a></li>
+            <li><a href="emergency_services.html">Emergency Services</a></li>
+            <li><a href="women_helpline.html">Women Helpline</a></li>
+            <li><a href="child_helpline.html">Child Helpline</a></li>
+            <li><a href="health_helpline.html">Health Helpline</a></li>
+            <li><a href="mental_helpline.html">Mental Health Helpline</a></li>
+            <li><a href="senior_helpline.html">Senior Citizens Helpline</a></li>
+            <li><a href="legal_helpline.html">Legal Aid and Human Rights</a></li>
+            <li><a href="disaster_helpline.html">Disaster Management Helpline</a></li>
+            <li><a href="road_helpline.html">Road Safety Helpline</a></li>
+            <li><a href="railway_helpline.html">Railway Helpline</a></li>
+            <li><a href="app_customer_care.html">App Customer Care</a></li>
+        </ul>
+    </div>
+
+    <div class="main-content">
+        <h2 class="header">Legal Aid and Human Rights Helpline Services</h2>
+        <div class="services-grid">
+            <div class="service-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4d16uP1icaUIhVujVrnD-_Ihfy7URoBA-XA&s" alt="NHRC Helpline" />
+                <h3>NHRC Helpline</h3>
+                <div class="button-group">
+                    <button class="call-button" id="call-fire"onclick="makeCall('14433')">Call</button>
+                    <button class="call-button" id="call-fire"onclick="sendMessage('14433')">Message</button> 
+                </div>
+            </div>
+            <div class="service-item">
+                <img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw8yEGkII-JkXvDW37Ik6toL7aASBmuaDmBrgfDgPSqKMMDCBC2OcCCGUGSLLC--jKCl8&usqp=CAU" alt="Legal Aid Helpline" />
+                <h3>Legal Aid Helpline</h3>
+                <div class="button-group">
+                    <button class="call-button" id="call-fire"onclick="makeCall('15100')">Call</button>
+                    <button class="call-button" id="call-fire"onclick="sendMessage('15100')">Message</button>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+
+    <script src="location.js"></script>
+</body>
+</html>
